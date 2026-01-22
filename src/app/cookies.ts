@@ -4,7 +4,7 @@ export const listCookies = [
   { name: "Nastar Keju", image: "/cookies/nastar-keju.webp", price: "30,000" },
   { name: "Putri Salju", image: "/cookies/putri-salju.webp", price: "30,000" },
   { name: "Semprit", image: "/cookies/semprit.webp", price: "30,000" },
-  { name: "Tambir", image: "/cookies/tumbrint.webp", price: "30,000" },
+  { name: "Thumbrint", image: "/cookies/tumbrint.webp", price: "30,000" },
   { name: "Kacang", image: "/cookies/kacang.webp", price: "30,000" },
   { name: "Sagu Keju", image: "/cookies/sagu-keju.webp", price: "30,000" },
   { name: "Kue Stroberry", image: "/cookies/stroberry.webp", price: "30,000" },
